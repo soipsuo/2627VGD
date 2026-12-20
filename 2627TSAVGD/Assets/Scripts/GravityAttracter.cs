@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class GravityAttract
+public class GravityAttract : MonoBehaviour 
 {
     
 }
