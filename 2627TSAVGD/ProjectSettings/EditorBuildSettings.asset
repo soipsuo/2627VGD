@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu AWESOMEEEE.unity
+    guid: 4aa2b6c1b629b437193d9fcfab76aab3
   m_configObjects: {}
